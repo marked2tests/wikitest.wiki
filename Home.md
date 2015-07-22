@@ -1,9 +1,25 @@
 # Home
 
-Welcome to the wikitest wiki!
+Welcome to the wikitest wiki! Here is a list of links to other pages:
 
-Here is a list of links to other pages:
+1. Link to page [Lorem](Lorem) (markdown code: `[Lorem](Lorem)`)
+2. Link to page [Ipsum](Ipsum)
 
-1. Link to page [Lorem](lorem)
-2. Link to page [Ipsum](ipsum)
 
+### Note
+
+This is the content of multimd file
+
+
+	# marked2.md file
+
+	<<[Home.md]
+	<<[Ipsum.md]
+	<<[Lorem.md]
+
+
+this is the folder content
+
+	Home.md		Ipsum.md	Lorem.md	marked2.md
+
+---
